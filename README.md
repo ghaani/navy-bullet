@@ -20,8 +20,7 @@
 
   ## پیش‌نمایش
 
-![پیش‌نمایش نمودار Navy Bullet با داده‌های فرضی](assets/navy-bullet-preview.webp)
-
+<img src="assets/navy-bullet-preview.webp" alt="پیش‌نمایش Navy Bullet با داده‌های فرضی" width="500">
 
 ## ساختار سورس
 
