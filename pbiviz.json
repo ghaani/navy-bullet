@@ -1,0 +1,20 @@
+{
+  "visual": {
+    "name": "NavyBulletFA",
+    "displayName": "Navy Bullet | نمودار هدف",
+    "guid": "NavyBulletFA8B857699634242B18FD986BD66AA0C07",
+    "visualClassName": "Visual",
+    "version": "1.1.0.0",
+    "description": "Persian single-KPI bullet chart with a rounded track and a separate target marker.",
+    "supportUrl": "https://learn.microsoft.com/power-bi/developer/visuals/import-visual",
+    "gitHubUrl": ""
+  },
+  "apiVersion": "5.3.0",
+  "author": {"name": "Navy Bullet", "email": "navy-bullet@example.invalid"},
+  "assets": {"icon": "assets/icon.png"},
+  "style": "style/visual.less",
+  "capabilities": "capabilities.json",
+  "dependencies": null,
+  "stringResources": [],
+  "version": "1.1.0.0"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "navy-bullet-fa",
+  "version": "1.1.0",
+  "private": true,
+  "scripts": {"package": "pbiviz package"},
+  "dependencies": {"powerbi-visuals-api": "5.3.0"},
+  "devDependencies": {"powerbi-visuals-tools": "5.6.0", "typescript": "~5.6.3"}
+}

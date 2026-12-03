@@ -1,0 +1,45 @@
+{
+  "dataRoles": [
+    {"name":"actual", "displayName":"Actual | مقدار فعلی", "kind":"Measure", "requiredTypes":[{"numeric":true}]},
+    {"name":"target", "displayName":"Target | تارگت", "kind":"Measure", "requiredTypes":[{"numeric":true}]}
+  ],
+  "dataViewMappings": [
+    {
+      "conditions": [{"actual":{"max":1},"target":{"max":1}}],
+      "table":{"rows":{"select":[{"bind":{"to":"actual"}},{"bind":{"to":"target"}}],"dataReductionAlgorithm":{"top":{"count":1}}}}
+    }
+  ],
+  "objects": {
+    "labels": {
+      "displayName": "Labels | برچسب‌ها",
+      "properties": {
+        "title":{"displayName":"عنوان شاخص", "type":{"text":true}},
+        "prefix":{"displayName":"عنوان نشانگر هدف", "type":{"text":true}},
+        "showTitle":{"displayName":"نمایش عنوان شاخص", "type":{"bool":true}},
+        "showTargetLabel":{"displayName":"نمایش عدد هدف", "type":{"bool":true}},
+        "persianNumbers":{"displayName":"ارقام فارسی", "type":{"bool":true}},
+        "decimals":{"displayName":"اعشار (−۱ = طبق Measure)", "type":{"integer":true}},
+        "actualFontSize":{"displayName":"اندازه فونت مقدار فعلی (px؛ ۰ = خودکار)", "type":{"integer":true}},
+        "titleFontSize":{"displayName":"اندازه فونت عنوان شاخص (px؛ ۰ = خودکار)", "type":{"integer":true}},
+        "targetFontSize":{"displayName":"اندازه فونت برچسب هدف (px؛ ۰ = خودکار)", "type":{"integer":true}}
+      }
+    },
+    "scale": {
+      "displayName": "Scale | مقیاس",
+      "properties": {
+        "maximum":{"displayName":"انتهای مقیاس (۰ = خودکار)", "type":{"numeric":true}}
+      }
+    },
+    "appearance": {
+      "displayName": "Colors | رنگ‌ها",
+      "properties": {
+        "actualColor":{"displayName":"میلهٔ مقدار فعلی", "type":{"fill":{"solid":{"color":true}}}},
+        "trackColor":{"displayName":"نوار پس‌زمینه", "type":{"fill":{"solid":{"color":true}}}},
+        "targetColor":{"displayName":"خط هدف", "type":{"fill":{"solid":{"color":true}}}},
+        "textColor":{"displayName":"نوشته‌ها", "type":{"fill":{"solid":{"color":true}}}}
+      }
+    }
+  },
+  "privileges": [],
+  "supportsLandingPage": true
+}
