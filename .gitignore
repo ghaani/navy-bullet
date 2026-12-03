@@ -1,0 +1,27 @@
+# Node.js and Power BI Visuals tooling
+node_modules/
+.tmp/
+dist/
+coverage/
+*.tsbuildinfo
+*.log
+
+# Publish compiled visuals via GitHub Releases, not in source control
+*.pbiviz
+
+# Local Power BI reports and workspace data
+*.pbix
+*.pbit
+*.pbip
+.pbi/
+
+# Local credentials and editor/OS files
+.env
+.env.*
+*.pfx
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
