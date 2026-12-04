@@ -4,8 +4,8 @@
     "displayName": "Navy Bullet | نمودار هدف",
     "guid": "NavyBulletFA8B857699634242B18FD986BD66AA0C07",
     "visualClassName": "Visual",
-    "version": "1.1.0.0",
-    "description": "Persian single-KPI bullet chart with a rounded track and a separate target marker.",
+    "version": "1.2.0.0",
+    "description": "Persian single-KPI bullet chart with a rounded track and two target markers, with the second optional.",
     "supportUrl": "https://learn.microsoft.com/power-bi/developer/visuals/import-visual",
     "gitHubUrl": ""
   },
@@ -16,5 +16,5 @@
   "capabilities": "capabilities.json",
   "dependencies": null,
   "stringResources": [],
-  "version": "1.1.0.0"
+  "version": "1.2.0.0"
 }

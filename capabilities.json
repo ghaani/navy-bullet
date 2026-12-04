@@ -1,12 +1,13 @@
 {
   "dataRoles": [
     {"name":"actual", "displayName":"Actual | مقدار فعلی", "kind":"Measure", "requiredTypes":[{"numeric":true}]},
-    {"name":"target", "displayName":"Target | تارگت", "kind":"Measure", "requiredTypes":[{"numeric":true}]}
+    {"name":"target", "displayName":"Target | تارگت", "kind":"Measure", "requiredTypes":[{"numeric":true}]},
+    {"name":"target2", "displayName":"Target 2 | هدف دوم (اختیاری)", "kind":"Measure", "requiredTypes":[{"numeric":true}]}
   ],
   "dataViewMappings": [
     {
-      "conditions": [{"actual":{"max":1},"target":{"max":1}}],
-      "table":{"rows":{"select":[{"bind":{"to":"actual"}},{"bind":{"to":"target"}}],"dataReductionAlgorithm":{"top":{"count":1}}}}
+      "conditions": [{"actual":{"max":1},"target":{"max":1},"target2":{"max":1}}],
+      "table":{"rows":{"select":[{"bind":{"to":"actual"}},{"bind":{"to":"target"}},{"bind":{"to":"target2"}}],"dataReductionAlgorithm":{"top":{"count":1}}}}
     }
   ],
   "objects": {
@@ -15,6 +16,7 @@
       "properties": {
         "title":{"displayName":"عنوان شاخص", "type":{"text":true}},
         "prefix":{"displayName":"عنوان نشانگر هدف", "type":{"text":true}},
+        "prefix2":{"displayName":"عنوان نشانگر هدف دوم", "type":{"text":true}},
         "showTitle":{"displayName":"نمایش عنوان شاخص", "type":{"bool":true}},
         "showTargetLabel":{"displayName":"نمایش عدد هدف", "type":{"bool":true}},
         "persianNumbers":{"displayName":"ارقام فارسی", "type":{"bool":true}},
@@ -36,6 +38,7 @@
         "actualColor":{"displayName":"میلهٔ مقدار فعلی", "type":{"fill":{"solid":{"color":true}}}},
         "trackColor":{"displayName":"نوار پس‌زمینه", "type":{"fill":{"solid":{"color":true}}}},
         "targetColor":{"displayName":"خط هدف", "type":{"fill":{"solid":{"color":true}}}},
+        "target2Color":{"displayName":"خط هدف دوم", "type":{"fill":{"solid":{"color":true}}}},
         "textColor":{"displayName":"نوشته‌ها", "type":{"fill":{"solid":{"color":true}}}}
       }
     }
