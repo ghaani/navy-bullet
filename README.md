@@ -27,6 +27,9 @@
 - `pbiviz.json` — شناسه، نسخه و فرادادهٔ ویژوال برای بسته‌بندی.
 - `style/visual.less` و `assets/icon.png` — فایل استایل و آیکون ویژوال.
 
+<img src="assets/navy-bullet-preview.webp" alt="پیش‌نمایش Navy Bullet با داده‌های فرضی" width="500">
+
+
 ## بررسی سورس و ساخت بسته
 
 با Node.js و npm، دستورهای زیر را در ریشهٔ ریپازیتوری اجرا کنید. پروژه از `powerbi-visuals-tools` نسخهٔ `5.6.0` و `powerbi-visuals-api` نسخهٔ `5.3.0` استفاده می‌کند.
